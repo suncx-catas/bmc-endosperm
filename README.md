@@ -1,32 +1,49 @@
-# BMC Endosperm — Transcriptional streamlining and post-transcriptional uncoupling in coconut endosperm domestication
+English | [中文](README_CN.md)
 
-**Authors:** Chengxu Sun, Hongxing Cao*
+# BMC Endosperm — Transcriptional Streamlining and Post-Transcriptional Uncoupling in Coconut Endosperm Domestication
 
-**Journal:** *BMC Plant Biology*  
+**Authors:** Chengxu Sun, Hongxing Cao*  
+**Affiliation:** Coconut Research Institute, Chinese Academy of Tropical Agricultural Sciences (CRI-CATAS)  
+**Target Journal:** *BMC Plant Biology*  
 **Version:** V17.3 (2026-06-21)
+
+## Highlights
+
+- **Progressive Transcriptional Streamlining:** Mid-stage upregulated genes decline monotonically along the domestication gradient from wild-type tall CK (4,400 genes) to intermediate dwarf W6 (3,111) and fully domesticated dwarf W5 (1,104).
+- **Proteomic Profiling:** TMT quantitative proteomics identified 7,550 proteins in W6 endosperm, including 1,723 differentially abundant proteins (DEPs) at the mid-stage transition.
+- **Transcript–Protein Uncoupling:** Direct comparison across 6,967 shared gene–protein pairs shows moderate global correlation (Pearson *r* = 0.41, *P* = 1.2 × 10⁻²⁸⁶), with cell wall and chloroplast/plastid proteins exhibiting disproportionate protein-level amplification.
+
+## Abstract
+
+We performed RNA-seq and TMT-based proteomic profiling of endosperm across three developmental stages (early, mid, late) in three coconut cultivars spanning wild-type (CK) to domesticated dwarf varieties (W5, W6). Transcriptome profiling revealed progressive transcriptional streamlining during domestication: CK activated 4,400 genes at the mid-stage versus 3,111 in W6 and 1,104 in W5. Proteomic analysis identified 7,550 proteins in W6, with 1,723 DEPs at the mid-stage transition. Direct comparison of 6,967 shared gene–protein pairs revealed a significant positive correlation (Pearson *r* = 0.41, *P* = 1.2 × 10⁻²⁸⁶), with cell wall and chloroplast/plastid proteins showing disproportionate protein-level amplification.
 
 ## Contents
 
 | Path | Description |
 |:-----|:------------|
-| `BMC_PlantBiology_V17.3.md` | Full manuscript |
-| `scripts/build_bmc_fig1.py` | Figure 1 generation (transcriptional streamlining) |
-| `scripts/build_bmc_fig2.py` | Figure 2 generation (transcript–protein decoupling) |
-| `scripts/build_bmc_fig3.py` | Figure 3 generation (metabolic reversal model) |
+| `BMC_PlantBiology_V17.3.md` | Full manuscript (V17.3) |
+| `scripts/build_bmc_fig1.py` | Figure 1 generation script (transcriptional streamlining) |
+| `scripts/build_bmc_fig2.py` | Figure 2 generation script (transcript–protein decoupling) |
+| `scripts/build_bmc_fig3.py` | Figure 3 generation script (metabolic reversal model) |
 | `figures/Fig1.tiff` | Publication-quality Figure 1 |
 | `figures/Fig2.tiff` | Publication-quality Figure 2 |
 | `figures/Fig3.tiff` | Publication-quality Figure 3 |
-| `figures/FigS1_PCA_transcriptome.pdf` | Supplementary Figure S1 |
-
-## Abstract
-
-We performed RNA-seq and TMT-based proteomic profiling of endosperm across three developmental stages (early, mid, late) in three coconut cultivars spanning wild-type (CK) to domesticated dwarf varieties (W5, W6). Transcriptome profiling revealed progressive transcriptional streamlining during domestication: CK activated 4,400 genes at the mid-stage versus 3,111 in W6 and 1,104 in W5. Proteomic analysis identified 7,550 proteins in W6, with 1,723 DEPs at the mid-stage transition. Direct comparison of 6,967 shared gene–protein pairs revealed a significant positive correlation (Pearson r = 0.41, P = 1.2 × 10⁻²⁸⁶), with cell wall and chloroplast/plastid proteins showing disproportionate protein-level amplification.
+| `figures/FigS1_PCA_transcriptome.pdf` | Supplementary Figure S1 (transcriptome PCA) |
 
 ## Data Availability
 
-Raw RNA-seq data: NCBI SRA BioProject PRJNA1477953.  
-TMT proteomic data: Supplementary Table S4 (see manuscript).
+- Raw RNA-seq data: NCBI SRA BioProject `PRJNA1477953`
+- TMT proteomic data: Supplementary Table S4 (see manuscript)
+
+## Related Repositories (CRI-CATAS Coconut Research Platform)
+
+- [`jxb-endo-dev`](https://github.com/suncx-catas/jxb-endo-dev) — Multi-omics dissection of the liquid-to-solid endosperm transition
+- [`fc05-endosperm-atlas`](https://github.com/suncx-catas/fc05-endosperm-atlas) — Multi-tissue metabolome atlas of coconut endosperm
+- [`pbj-abc1k7`](https://github.com/suncx-catas/pbj-abc1k7) — Multi-omics evidence linking *ABC1K7* to defense release and carbon reallocation
+- [`icp-24snp`](https://github.com/suncx-catas/icp-24snp) — 24-SNP panel for industrial variety authentication
+- [`hr01-breeding`](https://github.com/suncx-catas/hr01-breeding) — Forward–reverse framework for empirical breeding indicator simplification
+- [`ptm-align`](https://github.com/suncx-catas/ptm-align) — Cross-species meristem functional alignment framework
 
 ## License
 
-MIT
+MIT License
