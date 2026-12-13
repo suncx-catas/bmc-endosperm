@@ -97,7 +97,7 @@ Endosperm tissue was collected from three coconut (*Cocos nucifera* L.) cultivar
 
 ### 4.2 RNA-seq and transcriptomic analysis
 
-Total RNA was extracted using the CTAB method. Library preparation and sequencing were performed on the Illumina NovaSeq 6000 platform (150 bp paired-end reads). Reads were mapped to the coconut reference genome using HISAT2 (Kim et al., 2019), and gene-level read counts were quantified using featureCounts (Liao et al., 2014). Differential expression analysis was performed using edgeR (Robinson et al., 2010) with the quasi-likelihood F-test. Genes with |log₂ fold-change| > 1, mean FPKM > 1 in at least one condition, and Benjamini–Hochberg adjusted P-value (FDR) < 0.05 were considered differentially expressed (DEGs). KEGG pathway enrichment was performed using clusterProfiler (Wu et al., 2021) with Benjamini–Hochberg correction.
+Total RNA was extracted using the CTAB method. Library preparation and sequencing were performed on the Illumina NovaSeq 6000 platform (150 bp paired-end reads). Reads were mapped to the coconut reference genome [The reference genome source, assembly accession, and annotation version are not recorded in this manuscript and remain to be supplied; coordinates and gene IDs are valid only within the reference version actually used.] using HISAT2 (Kim et al., 2019), and gene-level read counts were quantified using featureCounts (Liao et al., 2014). Differential expression analysis was performed using edgeR (Robinson et al., 2010) with the quasi-likelihood F-test. Genes with |log₂ fold-change| > 1, mean FPKM > 1 in at least one condition, and Benjamini–Hochberg adjusted P-value (FDR) < 0.05 were considered differentially expressed (DEGs). KEGG pathway enrichment was performed using clusterProfiler (Wu et al., 2021) with Benjamini–Hochberg correction.
 
 ### 4.3 Proteomic analysis
 
@@ -105,7 +105,7 @@ Proteins were extracted from W6 endosperm tissue, digested with trypsin, and lab
 
 ### 4.4 Data availability
 
-Raw sequencing data have been deposited in the NCBI Sequence Read Archive under BioProject PRJNA1477953. Proteomic data are available in the Supplementary Materials.
+Raw sequencing data were stated to have been deposited in the NCBI Sequence Read Archive under BioProject PRJNA1477953. [Correction, 2026-12-13: Checked against NCBI on 2026-12-13, accession PRJNA1477953 returned no records in the NCBI BioProject and SRA databases (E-utilities esearch count = 0 in both; esummary returned an error), so it is not publicly retrievable at NCBI as of that date (possibly embargoed/private or erroneous); its data-type attribution is therefore unverified and must not be cited until a public NCBI record is confirmed.] Proteomic data were stated to be available in the Supplementary Materials; the supplementary tables are not present in this repository and remain to be deposited.
 
 ---
 
@@ -113,7 +113,7 @@ Raw sequencing data have been deposited in the NCBI Sequence Read Archive under 
 
 ### Data availability
 
-Raw RNA-seq data: NCBI SRA BioProject PRJNA1477953. TMT proteomic data: Supplementary Table S4. All analysis scripts are available at [https://github.com/suncx-catas/bmc-endosperm](https://github.com/suncx-catas/bmc-endosperm).
+**Correction note (2026-12-13):** earlier versions stated: raw RNA-seq data under NCBI SRA BioProject PRJNA1477953; TMT proteomic data in Supplementary Table S4; and all analysis scripts available at [https://github.com/suncx-catas/bmc-endosperm](https://github.com/suncx-catas/bmc-endosperm). Checked against NCBI on 2026-12-13, accession PRJNA1477953 returned no records in the NCBI BioProject and SRA databases (E-utilities esearch count = 0 in both; esummary returned an error), so it is not publicly retrievable at NCBI as of that date (possibly embargoed/private or erroneous); its data-type attribution is therefore unverified and must not be cited until a public NCBI record is confirmed. Supplementary Table S4 is not in this repository. This repository contains the manuscript, figure files, and three figure-generation scripts (`scripts/build_bmc_fig1.py`, `scripts/build_bmc_fig2.py`, `scripts/build_bmc_fig3.py`) only; the underlying analysis scripts and data matrices are not in this repository and remain to be deposited.
 
 ### Acknowledgements
 
