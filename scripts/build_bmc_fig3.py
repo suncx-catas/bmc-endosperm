@@ -73,8 +73,9 @@ ax.text(5, 1.0, 'CK (wild) \u2192 W6 (intermediate) \u2192 W5 (domesticated dwar
 
 ax.text(-0.2, 5.2, 'a', fontsize=14, fontweight='bold')
 
-outdir = '/home/ubuntu/palm-vp/.vitepress/dist/figures/bmc_v3'
-import os; os.makedirs(outdir, exist_ok=True)
+import os
+outdir = os.environ.get('BMC_FIG_OUTDIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'figures'))
+os.makedirs(outdir, exist_ok=True)
 fig.savefig(f'{outdir}/Fig3.png', dpi=300)
 fig.savefig(f'{outdir}/Fig3.tiff', dpi=600, pil_kwargs={'compression': 'lzw'})
 plt.close()
