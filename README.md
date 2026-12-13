@@ -32,8 +32,9 @@ We performed RNA-seq and TMT-based proteomic profiling of endosperm across three
 
 ## Data Availability
 
-- Raw RNA-seq data: NCBI SRA BioProject `PRJNA1477953`
-- TMT proteomic data: Supplementary Table S4 (see manuscript)
+- Raw RNA-seq data were stated to be under NCBI SRA BioProject `PRJNA1477953`. Checked against NCBI on 2026-12-13, accession PRJNA1477953 returned no records in the NCBI BioProject and SRA databases (E-utilities esearch count = 0 in both; esummary returned an error), so it is not publicly retrievable at NCBI as of that date (possibly embargoed/private or erroneous); its data-type attribution is therefore unverified and must not be cited until a public NCBI record is confirmed.
+- TMT proteomic data were stated to be in Supplementary Table S4; that table is not in this repository and remains to be deposited.
+- This repository contains the manuscript, figure files, and three figure-generation scripts only; analysis scripts and data matrices are not in this repository.
 
 ## Related Repositories (CRI-CATAS Coconut Research Platform)
 
