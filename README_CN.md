@@ -32,8 +32,9 @@
 
 ## 数据获取
 
-- 原始 RNA-seq 数据：NCBI SRA BioProject `PRJNA1477953`
-- TMT 定量蛋白组数据：见手稿补充表 Supplementary Table S4
+- 原始 RNA-seq 数据此前称存于 NCBI SRA BioProject `PRJNA1477953`。2026-12-13 经 NCBI 核查，登录号 PRJNA1477953 在 NCBI BioProject 与 SRA 数据库均无记录（E-utilities esearch 两库 count 均为 0，esummary 返回错误），截至该日该登录号在 NCBI 不可公开检索（可能处于 embargo/私有状态或登录号有误）；其数据类型归属未核实，在确认公开 NCBI 记录前不得引用。
+- TMT 定量蛋白组数据此前称见补充表 Supplementary Table S4；该表不在本仓库内，尚待存入。
+- 本仓库仅含手稿、图文件与三个作图脚本；分析脚本与数据矩阵不在本仓库内。
 
 ## 相关研究仓库（中国热科院椰子研究所研究平台）
 
