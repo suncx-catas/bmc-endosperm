@@ -20,7 +20,9 @@ fig, axes = plt.subplots(1, 3, figsize=(7.2, 3.6))
 ax = axes[0]
 cultivars = ['CK', 'W6', 'W5']
 up   = [4400, 3111, 1104]
-down = [6674, 2865, 2503]
+# W5 down = 2,005 per manuscript V17.3 (1,104 + 2,005 = 3,109, matching panel b total;
+# the earlier script value 2,503 was inconsistent with both — anchor A31, corrected 2026-12-13)
+down = [6674, 2865, 2005]
 x = np.arange(len(cultivars)); w = 0.35
 
 bars_up = ax.bar(x - w/2, up, w, color='#E74C3C', label='Upregulated')
@@ -85,8 +87,9 @@ for i, (ax_i, label) in enumerate(zip(axes, ['a', 'b', 'c'])):
               fontfamily='sans-serif')
 
 plt.tight_layout(pad=1.2)
-outdir = '/home/ubuntu/palm-vp/.vitepress/dist/figures/bmc_v3'
-import os; os.makedirs(outdir, exist_ok=True)
+import os
+outdir = os.environ.get('BMC_FIG_OUTDIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'figures'))
+os.makedirs(outdir, exist_ok=True)
 fig.savefig(f'{outdir}/Fig1.png', dpi=300, format='png')
 fig.savefig(f'{outdir}/Fig1.tiff', dpi=600, format='tiff', pil_kwargs={'compression': 'lzw'})
 plt.close()
